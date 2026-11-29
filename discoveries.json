@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:15:38.105570+00:00",
+  "updated_at": "2026-11-29T14:15:52.169874+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -11,7 +11,7 @@
       "new": 0,
       "pages_failed": 0,
       "state": "checked",
-      "links_found": 6
+      "links_found": 5
     },
     "L'Orage": {
       "new": 0,
@@ -31,20 +31,6 @@
     }
   },
   "events": [
-    {
-      "id": "web:843f541fb705c5a911b68b79",
-      "organizer": "Luxuria",
-      "title": "DENTELLE NOIR & TRANSPARENCE",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
-      "url": "https://www.clubluxuria.ca/event-details/dentelle-noir-transparence-2",
-      "description": "Annonce publique : consulter la source pour les détails.",
-      "status": "discovered",
-      "visibility": "group",
-      "poster_url": "",
-      "created_by": "web"
-    },
     {
       "id": "web:47879c18f8b17b165e2ec566",
       "organizer": "Luxuria",
