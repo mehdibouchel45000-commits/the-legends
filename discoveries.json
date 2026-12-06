@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:19:55.306547+00:00",
+  "updated_at": "2026-12-06T14:15:06.157153+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -11,7 +11,7 @@
       "new": 0,
       "pages_failed": 0,
       "state": "checked",
-      "links_found": 4
+      "links_found": 3
     },
     "L'Orage": {
       "new": 0,
@@ -31,20 +31,6 @@
     }
   },
   "events": [
-    {
-      "id": "web:7cf8661683f33bc3aeabefd7",
-      "organizer": "Luxuria",
-      "title": "LE BAL EN ROUGE",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
-      "url": "https://www.clubluxuria.ca/event-details/le-bal-en-rouge-2",
-      "description": "Annonce publique : consulter la source pour les détails.",
-      "status": "discovered",
-      "visibility": "group",
-      "poster_url": "",
-      "created_by": "web"
-    },
     {
       "id": "web:b2f11b154bf55b3ef94bb95c",
       "organizer": "Luxuria",
