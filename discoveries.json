@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:04:49.181923+00:00",
+  "updated_at": "2026-12-10T15:00:56.288974+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -8,7 +8,7 @@
       "links_found": 5
     },
     "Luxuria": {
-      "new": 1,
+      "new": 0,
       "pages_failed": 0,
       "state": "checked",
       "links_found": 4
