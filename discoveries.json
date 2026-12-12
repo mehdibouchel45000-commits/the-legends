@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:56:44.863070+00:00",
+  "updated_at": "2026-12-12T14:37:01.047260+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -11,7 +11,7 @@
       "new": 0,
       "pages_failed": 0,
       "state": "checked",
-      "links_found": 4
+      "links_found": 3
     },
     "L'Orage": {
       "new": 0,
@@ -31,20 +31,6 @@
     }
   },
   "events": [
-    {
-      "id": "web:b2f11b154bf55b3ef94bb95c",
-      "organizer": "Luxuria",
-      "title": "🔥 LADIES NIGHT — WHITE CHRISTMAS 🔥 CANADIAN SEXY MALE DANCERS",
-      "date": "2026-12-11",
-      "time": "19:00",
-      "place": "Au Complexe Luxuria",
-      "url": "https://www.clubluxuria.ca/event-details/ladies-night-white-christmas-canadian-sexy-male-dancers",
-      "description": "Annonce publique : consulter la source pour les détails.",
-      "status": "discovered",
-      "visibility": "group",
-      "poster_url": "",
-      "created_by": "web"
-    },
     {
       "id": "web:41219728ef4c6448e405a002",
       "organizer": "Luxuria",
