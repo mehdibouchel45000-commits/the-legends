@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:49:39.582221+00:00",
+  "updated_at": "2026-12-20T14:00:39.481254+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -8,7 +8,7 @@
       "links_found": 5
     },
     "Luxuria": {
-      "new": 0,
+      "new": 1,
       "pages_failed": 0,
       "state": "checked",
       "links_found": 4
@@ -31,34 +31,6 @@
     }
   },
   "events": [
-    {
-      "id": "web:L'Orage:2026-12-19:Bal en blanc – édition givrée",
-      "organizer": "L'Orage",
-      "title": "Bal en blanc – édition givrée",
-      "date": "2026-12-19",
-      "time": "",
-      "place": "L'Orage, Montréal",
-      "url": "https://www.orage.club/post/samedi-19-dec-2026",
-      "description": "Événement annoncé sur la source liée.",
-      "status": "discovered",
-      "visibility": "group",
-      "poster_url": "",
-      "created_by": "web"
-    },
-    {
-      "id": "web:018cb9a6e4e813f8429073e5",
-      "organizer": "Luxuria",
-      "title": "CHRISTMAS UNWRAPPED",
-      "date": "2026-12-19",
-      "time": "18:00",
-      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
-      "url": "https://www.clubluxuria.ca/event-details/christmas-unwrapped",
-      "description": "Annonce publique : consulter la source pour les détails.",
-      "status": "discovered",
-      "visibility": "group",
-      "poster_url": "",
-      "created_by": "web"
-    },
     {
       "id": "web:Cirque de Boudoir:2026-12-31:Carnavalesque New Year's Eve 2026",
       "organizer": "Cirque de Boudoir",
@@ -123,6 +95,20 @@
       "time": "21:00",
       "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
       "url": "https://www.clubluxuria.ca/event-details/repeat-new-years-eve-2027",
+      "description": "Annonce publique : consulter la source pour les détails.",
+      "status": "discovered",
+      "visibility": "group",
+      "poster_url": "",
+      "created_by": "web"
+    },
+    {
+      "id": "web:955479f500e4b0666d9977b5",
+      "organizer": "Luxuria",
+      "title": "FIESTA LATINO HOT & SEXY (1)",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
+      "url": "https://www.clubluxuria.ca/event-details/fiesta-latino-hot-sexy-1-3",
       "description": "Annonce publique : consulter la source pour les détails.",
       "status": "discovered",
       "visibility": "group",
