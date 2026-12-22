@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:14:20.018235+00:00",
+  "updated_at": "2026-12-22T14:12:57.389154+00:00",
   "sources": {
     "Cirque de Boudoir": {
       "new": 0,
@@ -8,7 +8,7 @@
       "links_found": 5
     },
     "Luxuria": {
-      "new": 0,
+      "new": 1,
       "pages_failed": 0,
       "state": "checked",
       "links_found": 4
@@ -123,6 +123,20 @@
       "time": "18:00",
       "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
       "url": "https://www.clubluxuria.ca/event-details/bal-masque-erotique-5e-edition",
+      "description": "Annonce publique : consulter la source pour les détails.",
+      "status": "discovered",
+      "visibility": "group",
+      "poster_url": "",
+      "created_by": "web"
+    },
+    {
+      "id": "web:f1f27643bd9d021a9f34171d",
+      "organizer": "Luxuria",
+      "title": "CALIENTE",
+      "date": "2027-01-23",
+      "time": "18:00",
+      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
+      "url": "https://www.clubluxuria.ca/event-details/caliente-2",
       "description": "Annonce publique : consulter la source pour les détails.",
       "status": "discovered",
       "visibility": "group",
