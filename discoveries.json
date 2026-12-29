@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-28T23:24:05.732562+00:00",
+  "updated_at": "2026-12-29T20:47:55.683474+00:00",
   "sources": {
     "Cirque de Boudoir": {
-      "new": 1,
+      "new": 0,
       "pages_failed": 0,
       "state": "checked",
       "links_found": 6
     },
     "Luxuria": {
-      "new": 0,
+      "new": 1,
       "pages_failed": 0,
       "state": "checked",
-      "links_found": 5
+      "links_found": 6
     },
     "L'Orage": {
       "new": 0,
@@ -109,6 +109,20 @@
       "time": "19:00",
       "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
       "url": "https://www.clubluxuria.ca/event-details/fiesta-latino-hot-sexy-1-3",
+      "description": "Annonce publique : consulter la source pour les détails.",
+      "status": "discovered",
+      "visibility": "group",
+      "poster_url": "",
+      "created_by": "web"
+    },
+    {
+      "id": "web:542e5f78e72dd0d2f7e8034c",
+      "organizer": "Luxuria",
+      "title": "I FEEL SEXY",
+      "date": "2027-01-02",
+      "time": "21:00",
+      "place": "Complexe Le Luxuria 8820 Boul. Saint-Laurent, Montréal, QC H2N 1M4, Canada",
+      "url": "https://www.clubluxuria.ca/event-details/i-feel-sexy-3",
       "description": "Annonce publique : consulter la source pour les détails.",
       "status": "discovered",
       "visibility": "group",
